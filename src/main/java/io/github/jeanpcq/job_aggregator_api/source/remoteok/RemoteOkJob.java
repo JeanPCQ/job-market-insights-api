@@ -7,7 +7,7 @@ package io.github.jeanpcq.job_aggregator_api.source.remoteok;
 // IMPORTS: tools from other libraries that file file uses.
 // Jackson is the library Spring uses to convert JSON <-> Java Objects
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties; //lets us skip JSON field we don't map
-import com.gasterxml.jackson.annotation.JsonProperty; //maps a JSON key to a differently named field
+import com.fasterxml.jackson.annotation.JsonProperty; //maps a JSON key to a differently named field
 import java.util.List; // Java's ordered collection, used for "tags"
 
 // Annotation on the whole record:
@@ -21,7 +21,7 @@ public record RemoteOkJob (
     List<String> tags,
     String location,
     @JsonProperty("salary_min") Integer salaryMin,
-    @JsonPropery("Salary_max") Integer salaryMax,
+    @JsonProperty("Salary_max") Integer salaryMax,
     String date,
     String url
 
